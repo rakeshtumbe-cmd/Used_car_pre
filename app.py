@@ -1,6 +1,6 @@
-import joblib
 import pandas as pd
 import streamlit as st
+import joblib
 
 # Load the saved model
 model = joblib.load('car_price_model.pkl')
