@@ -38,8 +38,3 @@ if st.button('Predict Price'):
 
   # Display result
   st.success(f'Estimated Selling Price: **₹ {predicted_price:.2f} Lakhs**')
-Use code with caution.
-
-2. Create requirements.txt
-
-Create another file in the same folder named requirements.txt and add these exact library names so Streamlit kno
