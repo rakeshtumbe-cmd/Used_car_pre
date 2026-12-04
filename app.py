@@ -6,8 +6,8 @@ import joblib
 model = joblib.load('car_price_model.pkl')
 
 # App title and description
-st.set_page_config(page_title='Used Car Price Predictor', page_icon='🚗')
-st.title('🚗 Used Car Price Prediction App')
+st.set_page_config(page_title='Used Car Price Predictor')
+st.title('Used Car Price Prediction App')
 st.write(
     'Enter the details of the car below to estimate its selling price in Lakhs.'
 )
